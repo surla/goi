@@ -1,0 +1,41 @@
+{
+  "name": "goi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Japanese vocabulary API",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm typecheck && pnpm format:check && pnpm test"
+  },
+  "keywords": [],
+  "author": "",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.29.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.29.0",
+  "type": "module",
+  "dependencies": {
+    "@fastify/rate-limit": "^11.3.0",
+    "@fastify/swagger": "^9.10.0",
+    "@fastify/swagger-ui": "^6.1.5",
+    "fastify": "^5.12.9"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
